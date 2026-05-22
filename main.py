@@ -1,0 +1,1 @@
+print("LALR(1) Parser Project Started")
